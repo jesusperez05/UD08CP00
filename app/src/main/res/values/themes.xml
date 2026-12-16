@@ -1,0 +1,7 @@
+<resources>
+    <style name="Base.Theme.EjemploRV26v3" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <style name="Theme.EjemploRV26v3" parent="Base.Theme.EjemploRV26v3" />
+
+    <style name="Theme.EjemploRV26v3.Detalle" parent="Theme.Material3.DayNight" />
+</resources>
